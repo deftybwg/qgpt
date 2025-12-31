@@ -3,7 +3,7 @@
 #include "chatgpt.h"
 
 
-int main(void)
+int main(int argc, char *argv[])
 {
 
 	const char *api_key = getenv("OPENAI_API_KEY");
@@ -14,7 +14,7 @@ int main(void)
 		return 1;
 	}
 
-	const char *prompt ="how u goin mate?";
+	const char *prompt = argv[1];
 
 	char *reply = chatgpt_query(api_key, prompt);
 
