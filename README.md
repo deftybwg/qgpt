@@ -12,5 +12,4 @@
 gcc qgpt.c chatgpt.c cJSON.c -o qgpt -lcurl
 ```
 
-<img width="1056" height="549" alt="2025-12-31_14-38" src="https://github.com/user-attachments/assets/81bfd005-795c-442c-9454-fb307aae8e2c" />
-
+<img width="1198" height="452" alt="2025-12-31_14-55" src="https://github.com/user-attachments/assets/b69fb62e-72da-4324-8383-58af47770cd0" />
